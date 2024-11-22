@@ -12,7 +12,9 @@ The test code is organized as follows:
     │   └── mod.rs
     ├── test_auth.rs
     ├── test_basic.rs
+    ├── test_checkmail.rs
     ├── test_health.rs
+    ├── test_register.rs
     └── test_token.rs
 ```
 ### Test Helper Functions
@@ -47,3 +49,21 @@ The current test workflow consists of the following test files:
 - Register with an existing email → Should fail.
 - Login with a non-existent email → Should fail.
 - Login with a wrong password → Should fail.
+
+### `test_checkmail.rs`:
+- Check existing email
+- Check non-existing email
+- Send malformed email
+- Send empty email
+- Send very long email
+- Send unexpected JSON structure
+
+### `test_register.rs`:
+- Register with valid credentials
+- Register with invalid email format
+- Register with empty password
+- Register with very long password
+- Register with very long email
+- Register same email twice
+- Register with special characters in email
+- Send unexpected JSON structure
