@@ -20,6 +20,14 @@ The test code is organized as follows:
 The helper functions, including the `TestServer` setup and database initialization, are defined in `mod.rs`.  
 These functions are executed for each test to ensure a clean environment.
 
+## Test Execution
+To execute the tests, use the following command:
+```
+cargo test -- --test-threads=1
+```
+
+**Note:** Currently, it is not possible to run tests in parallel.
+
 ## Test Workflow
 The current test workflow consists of the following test files:
 
@@ -39,11 +47,3 @@ The current test workflow consists of the following test files:
 - Register with an existing email → Should fail.
 - Login with a non-existent email → Should fail.
 - Login with a wrong password → Should fail.
-
-## Test Execution
-To execute the tests, use the following command:
-```
-cargo test -- --test-threads=1
-```
-
-**Note:** Currently, it is not possible to run tests in parallel.
