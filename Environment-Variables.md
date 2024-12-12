@@ -7,7 +7,7 @@ This environment variable sets the secret key used to sign the JWT tokens. It is
 **Important:** Ensure that the key is long and random enough to prevent attacks. You can generate a secure secret key using the following command:
 
 ```bash
-openssl rand -base64 32
+head -c 32 /dev/urandom | base64 -w0
 ```
 **NOTE:** The `JWT_SECRET` must be at least 16 characters long. If this requirement is not met, the backend will terminate to ensure security compliance.
 
